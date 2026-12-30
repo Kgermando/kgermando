@@ -1,125 +1,48 @@
-# 👋 Hi, I'm Germain
+![Germain Kataku, Full-Stack Developer and Network Architect in Kinshasa, DR Congo](assets/banner.svg)
 
-<div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E9EF7&center=true&vCenter=true&width=435&lines=Full+Stack+Developer;Technology+Enthusiast;Always+Learning)
-  
-</div>
+I build software for businesses and public institutions in the Democratic Republic of Congo: payment, health, housing and document verification. I work across the whole stack, from the network and the server to the web and mobile apps.
 
-## 🚀 About Me
+- 10 years of experience in telecoms, IT systems and software development
+- Cisco CCNA, with hands-on data center work
+- Technical Director at **[ACATECH-DRC](https://acatech-drc.com)**
 
-Passionate fullStack developer with expertise in web and software development. I love creating innovative solutions and solving complex problems.
+## Projects
 
-- 🔭 I'm currently working on **[Project Name]**
-- 🌱 I'm currently learning **[New Technology]**
-- 👯 I'm looking to collaborate on **[Type of Projects]**
-- 💬 Ask me about **[Your Expertise]**
-- 📫 Contact: **[germainkataku@ictech-drc.com]**
-- ⚡ Fun fact: **[Something Interesting About You]**
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **Mbonge Pay** | Mobile payments for the DRC: scan a QR code, confirm with a PIN. No wallet: money goes straight to the recipient. | Go, Angular, Flutter |
+| **KolHome** | Booking platform for furnished apartments in Kolwezi, in French, English and Swahili. | Go, Angular, PostgreSQL |
+| **Authentik** | Desktop software that helps officers spot forged certificates. All analysis stays on the computer. | Python, PySide6 |
+| **HospitalSoft** | Hospital management, from consultations to the pharmacy. | Web app and API |
+| **W-Event** | Event invitations over WhatsApp, with RSVPs and live statistics. | Web app and API |
 
-## 🛠️ Languages and Technologies
+The source code of these projects is not listed here. Contact me if you would like to know more.
 
-### Programming Languages
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+## Tech stack
 
-### Frontend
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white) 
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) 
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+| | |
+| --- | --- |
+| **Languages** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) |
+| **Web, mobile, desktop** | ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![PySide6](https://img.shields.io/badge/PySide6-41CD52?style=flat-square&logo=qt&logoColor=white) ![Fyne (Go)](https://img.shields.io/badge/Fyne_%28Go%29-00ADD8?style=flat-square&logo=go&logoColor=white) |
+| **Backend** | ![Gin](https://img.shields.io/badge/Gin-008ECF?style=flat-square&logo=gin&logoColor=white) ![Fiber](https://img.shields.io/badge/Fiber-00ACD7?style=flat-square&logo=go&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white) |
+| **Data** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white) |
+| **AI** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) |
+| **Cloud** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square) |
+| **Servers and systems** | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square) ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white) ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp_Vault-6B5B00?style=flat-square&logo=vault&logoColor=white) |
+| **Network** | ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white) ![OPNsense](https://img.shields.io/badge/OPNsense-D94F00?style=flat-square&logo=opnsense&logoColor=white) |
 
-### Backend
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+## IT infrastructure and other skills
 
-### Databases
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+- **Data center:** server installation, commissioning and configuration, cabling and cross-connect, fiber optics, data center migration
+- **Network and telecoms:** network architecture, Cisco routing and switching, call centers
+- **Security:** JWT, AES and RSA encryption, mTLS, firewalls, web application firewall (OWASP)
+- **AI:** machine learning, deep learning, LLMs
+- **IT management:** technical leadership, CRM integration, user support and training, consulting for banks and public institutions
 
-### DevOps & Cloud
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+## Contact
 
-### Tools & Others
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+I am open to collaborations and new projects.
 
-## 💼 Professional Experience
-
-### 🏢 Innovation Creativity Technology (ICTECH) - CEO
-** 2024 - End Date or Present**
-- 📌 Description of your responsibilities and achievements
-- 📌 Technologies used: React, Node.js, PostgreSQL
-- 📌 Result: X% performance improvement
-
-## 🏆 Key Skills
-
-```text
-💡 Full Stack Development         ████████████████████ 100%
-💡 Software Architecture           ██████████████████░░  90%
-💡 DevOps & CI/CD                  ████████████████░░░░  80%
-💡 Design Patterns                 ████████████████░░░░  80%
-💡 RESTful API & GraphQL           ██████████████████░░  90%
-💡 Testing & Code Quality          ████████████████░░░░  80%
-💡 Agile/Scrum                     ██████████████████░░  90%
-💡 Problem Solving                 ████████████████████ 100%
-```
-
-<!-- ## 📊 GitHub Statistics
-
-<div align="center">
-  
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kgermando&show_icons=true&theme=radical&hide_border=true&count_private=true)
-  
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=kgermando&layout=compact&theme=radical&hide_border=true)
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=kgermando&theme=radical&hide_border=true)
-  
-</div> -->
-
-## 🤝 Contributing
-
-I'm always open to interesting collaborations! Feel free to contact me if you have project ideas or if you'd like to contribute to one of my projects.
-
-## 📫 Contact Me
-
-<div align="center">
-  
-  [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/votre-profil)
-  [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katakugermain@gmail.com)
-  [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://www.ictehc-drc.com)
-  
-</div>
-
----
-
-<div align="center">
-  
-  ![Profile Views](https://komarev.com/ghpvc/?username=kgermando&color=blueviolet&style=flat-square)
-  
-  **"Code is like humor. When you have to explain it, it's bad."** – Cory House
-  
-  ⭐️ From [KGERMANDO](https://github.com/kgermando)
-  
-</div>
+[![Website](https://img.shields.io/badge/acatech--drc.com-0b1b2e?style=for-the-badge)](https://acatech-drc.com)
+[![Email](https://img.shields.io/badge/Email-0b1b2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katakugermain@gmail.com)

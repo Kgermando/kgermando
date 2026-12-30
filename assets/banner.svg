@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Germain Kataku, Full-Stack Developer and Network Architect, Kinshasa, DR Congo">
+<style>
+text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+.m{font-family:Consolas,'DejaVu Sans Mono',Menlo,monospace}
+.l{fill:none;stroke:#2f5d8a;stroke-width:2}
+.p{fill:none;stroke:#ffc857;stroke-width:3;stroke-linecap:round;stroke-dasharray:14 400;animation:f 4s linear infinite}
+.b{animation-delay:-1.3s}.c{animation-delay:-2.6s}
+@keyframes f{from{stroke-dashoffset:414}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;stroke-dasharray:none;opacity:.35}}
+</style>
+<rect width="1200" height="320" rx="16" fill="#0b1b2e"/>
+<text x="64" y="84" class="m" font-size="20" fill="#7fb2e0">Kinshasa, DR Congo</text>
+<text x="60" y="158" font-size="68" font-weight="700" fill="#fff">Germain Kataku</text>
+<text x="64" y="208" font-size="28" fill="#d5e3f0">Full-Stack Developer &amp; Network Architect</text>
+<text x="64" y="262" class="m" font-size="20" fill="#ffc857">Go · Angular · Flutter · Python · Rust</text>
+<g>
+<path class="l" d="M800 160H920M920 160L1030 80H1120M920 160H1120M920 160L1030 240H1120"/>
+<path class="p" d="M800 160H920L1030 80H1120"/><path class="p b" d="M800 160H920H1120"/><path class="p c" d="M800 160H920L1030 240H1120"/>
+<g fill="#0b1b2e" stroke="#7fb2e0" stroke-width="3"><circle cx="800" cy="160" r="16"/><circle cx="920" cy="160" r="26"/><circle cx="1120" cy="80" r="16"/><circle cx="1120" cy="160" r="16"/><circle cx="1120" cy="240" r="16"/></g>
+<circle cx="920" cy="160" r="9" fill="#ffc857"/>
+<g class="m" font-size="17" fill="#9dbbd6" text-anchor="middle"><text x="800" y="204">network</text><text x="920" y="214">API</text><text x="1120" y="120">web</text><text x="1120" y="200">mobile</text><text x="1120" y="280">desktop</text></g>
+</g>
+</svg>
