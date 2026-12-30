@@ -1,10 +1,19 @@
 ![Germain Kataku, Full-Stack Developer and Network Architect in Kinshasa, DR Congo](assets/banner.svg)
 
-I build software for businesses and public institutions in the Democratic Republic of Congo: payment, health, housing and document verification. I work across the whole stack, from the network and the server to the web and mobile apps.
+**I build fintech, and the other systems people have to trust: health, business, public services.**
 
-- 10 years of experience in telecoms, IT systems and software development
-- Cisco CCNA, with hands-on data center work
-- Technical Director at **[ACATECH-DRC](https://acatech-drc.com)**
+For 10 years I have worked on every layer of them: the data center, the network, the server, the API and the app in the user's hand. That is how I can follow a problem from the server room to the screen.
+
+## Where I have worked
+
+| Field | What I did |
+| --- | --- |
+| **Fintech** | Mbonge Pay: QR code payments confirmed with a PIN, with signed requests and a ledger that cannot be altered |
+| **Public sector** | Designed software that detects forged certificates for the DRC's Ministry of Vocational Training |
+| **Telecoms** | Took part in the migration of Orange RDC's data center: servers, data and fiber optics (2017 – 2018) |
+| **Sales and distribution** | Built an application to manage and analyze sales data (2024) |
+| **Customer service** | Helped build a call center system, in use in 2019 – 2020 |
+| **Company leadership** | Co-founded Event DRC Technologie and led it as CEO (2020 – 2025) |
 
 ## Projects
 
@@ -15,8 +24,6 @@ I build software for businesses and public institutions in the Democratic Republ
 | **Authentik** | Desktop software that helps officers spot forged certificates. All analysis stays on the computer. | Python, PySide6 |
 | **HospitalSoft** | Hospital management, from consultations to the pharmacy. | Web app and API |
 | **W-Event** | Event invitations over WhatsApp, with RSVPs and live statistics. | Web app and API |
-
-The source code of these projects is not listed here. Contact me if you would like to know more.
 
 ## Tech stack
 
@@ -35,14 +42,16 @@ The source code of these projects is not listed here. Contact me if you would li
 ## IT infrastructure and other skills
 
 - **Data center:** server installation, commissioning and configuration, cabling and cross-connect, fiber optics, data center migration
-- **Network and telecoms:** network architecture, Cisco routing and switching, call centers
+- **Network and telecoms:** Cisco CCNA, network architecture, Cisco routing and switching, call centers
 - **Security:** JWT, AES and RSA encryption, mTLS, firewalls, web application firewall (OWASP)
 - **AI:** machine learning, deep learning, LLMs
-- **IT management:** technical leadership, CRM integration, user support and training, consulting for banks and public institutions
+- **IT management:** technical leadership, CRM integration, user support and training, consulting for public institutions
 
 ## Contact
 
-I am open to collaborations and new projects.
+I am always glad to talk about a system, an architecture or a difficult technical problem.
 
+Email: [support@acatech-drc.com](mailto:support@acatech-drc.com)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/germain-kataku-ba566a167)
 [![Website](https://img.shields.io/badge/acatech--drc.com-0b1b2e?style=for-the-badge)](https://acatech-drc.com)
-[![Email](https://img.shields.io/badge/Email-0b1b2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:katakugermain@gmail.com)
