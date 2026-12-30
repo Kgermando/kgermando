@@ -1,8 +1,10 @@
 ![Germain Kataku, Full-Stack Developer and Network Architect in Kinshasa, DR Congo](assets/banner.svg)
 
-**I build fintech, and the other systems people have to trust: health, business, public services.**
+### 👋 Hello and welcome, I'm Germain! 😊
 
-For 10 years I have worked on every layer of them: the data center, the network, the server, the API and the app in the user's hand. That is how I can follow a problem from the server room to the screen.
+**I build fintech, business software and the IT infrastructure they run on, for health, companies and public services.** 🚀
+
+For 10 years I have worked on every layer of these systems: the data center, the network, the server, the API and the app in the user's hand. That is how I can follow a problem from the server room to the screen.
 
 ## Where I have worked
 
@@ -49,7 +51,7 @@ For 10 years I have worked on every layer of them: the data center, the network,
 
 ## Contact
 
-I am always glad to talk about a system, an architecture or a difficult technical problem.
+Thank you for stopping by! 🙏 I am always glad to talk about a system, an architecture or a difficult technical problem. 😊
 
 Email: [support@acatech-drc.com](mailto:support@acatech-drc.com)
 
